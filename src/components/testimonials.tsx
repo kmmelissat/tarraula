@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Button, ArrowTile } from "@/components/button";
-import { useRouter } from "next/navigation";
+import { showDisclaimer } from "@/components/disclaimer";
 
 const img = (p: string) => `https://tarraula.us/images/${p}`;
 
@@ -42,7 +42,6 @@ const items = [
 
 export function Testimonials() {
   const [active, setActive] = useState(0);
-  const router = useRouter();
   const canHover = () => window.matchMedia("(hover: hover)").matches;
   const t = items[active];
 
@@ -79,7 +78,7 @@ export function Testimonials() {
                   aria-pressed={on}
                   onMouseEnter={() => canHover() && setActive(i)}
                   onFocus={() => setActive(i)}
-                  onClick={() => (on ? router.push(it.href) : setActive(i))}
+                  onClick={() => (on ? showDisclaimer() : setActive(i))}
                   style={{ flexGrow: it.ratio, flexBasis: 0, aspectRatio: it.ratio }}
                   data-t-card className="group relative block cursor-pointer overflow-hidden bg-surface text-left"
                 >

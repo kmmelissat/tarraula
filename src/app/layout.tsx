@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Playfair_Display, DM_Sans } from "next/font/google";
 import "./globals.css";
+import { Disclaimer } from "@/components/disclaimer";
 
 const serif = Playfair_Display({
   variable: "--font-serif",
@@ -52,7 +53,10 @@ export const viewport: Viewport = { themeColor: "#2d292a" };
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="es-SV" className={`${serif.variable} ${sans.variable} antialiased`}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Disclaimer />
+      </body>
     </html>
   );
 }

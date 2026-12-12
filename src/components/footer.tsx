@@ -76,7 +76,7 @@ export function Footer() {
 
       <div className="relative border-t border-white/10 bg-foreground">
         <div className="mx-auto flex max-w-7xl flex-col gap-4 px-6 py-6 text-xs md:flex-row md:items-center md:justify-between">
-          <p>© Tarraula, S.L. Todos los derechos reservados.</p>
+          <p>Propuesta de rediseño no oficial · sin relación con Tarraula · contenido de tarraula.us</p>
           <ul className="flex gap-6">
             {legal.map(([l, h]) => (
               <li key={h}>
