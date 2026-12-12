@@ -1,26 +1,64 @@
 @import "tailwindcss";
 
+/* ───────── Tarraula design tokens ─────────
+   Brand: #3D6F7D (primary) · #383435 (charcoal) · #2D292A (ink)
+   Scales are derived from the brand colors so they stay in sync. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --brand-primary: #3d6f7d;
+  --brand-charcoal: #383435;
+  --brand-ink: #2d292a;
+  --brand-paper: color-mix(in oklab, var(--brand-ink) 3%, white);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Primary (teal) */
+  --color-primary-50: color-mix(in oklab, var(--brand-primary) 8%, white);
+  --color-primary-100: color-mix(in oklab, var(--brand-primary) 16%, white);
+  --color-primary-200: color-mix(in oklab, var(--brand-primary) 32%, white);
+  --color-primary-300: color-mix(in oklab, var(--brand-primary) 52%, white);
+  --color-primary-400: color-mix(in oklab, var(--brand-primary) 76%, white);
+  --color-primary-500: var(--brand-primary);
+  --color-primary-600: color-mix(in oklab, var(--brand-primary) 84%, black);
+  --color-primary-700: color-mix(in oklab, var(--brand-primary) 68%, black);
+  --color-primary-800: color-mix(in oklab, var(--brand-primary) 50%, black);
+  --color-primary-900: color-mix(in oklab, var(--brand-primary) 34%, black);
+
+  /* Neutrals (charcoal → ink) */
+  --color-neutral-50: var(--brand-paper);
+  --color-neutral-100: color-mix(in oklab, var(--brand-charcoal) 8%, white);
+  --color-neutral-200: color-mix(in oklab, var(--brand-charcoal) 16%, white);
+  --color-neutral-300: color-mix(in oklab, var(--brand-charcoal) 30%, white);
+  --color-neutral-400: color-mix(in oklab, var(--brand-charcoal) 48%, white);
+  --color-neutral-500: color-mix(in oklab, var(--brand-charcoal) 66%, white);
+  --color-neutral-600: color-mix(in oklab, var(--brand-charcoal) 82%, white);
+  --color-neutral-700: var(--brand-charcoal);
+  --color-neutral-900: var(--brand-ink);
+
+  /* Semantic roles */
+  --color-background: var(--brand-paper);
+  --color-foreground: var(--brand-ink);
+  --color-accent: var(--color-primary-500);
+  --color-accent-hover: var(--color-primary-600);
+  --color-muted: var(--color-neutral-600);
+  --color-surface: var(--color-neutral-100);
+  --color-line: var(--color-neutral-200);
+  --color-on-dark: var(--brand-paper);
+
+  --font-sans: var(--font-sans-body);
+  --font-serif: var(--font-serif);
+
+  --radius-card: 0.25rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+html { scroll-behavior: smooth; }
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans-body), system-ui, sans-serif;
+}
+:focus-visible { outline: 2px solid var(--color-primary-400); outline-offset: 3px; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
 }
