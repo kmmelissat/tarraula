@@ -130,7 +130,7 @@ export function Projects() {
                   <div data-p-img className="absolute inset-0">
                     <Image
                       src={img(p.src)}
-                      alt={`${p.name}, ${p.place}`}
+                      alt={`Proyecto de diseño de interiores ${p.name}, ${p.place}`}
                       fill
                       sizes="(min-width:1024px) 60vw, 80vw"
                       className="object-cover transition duration-[1200ms] ease-out group-hover:scale-[1.04]"

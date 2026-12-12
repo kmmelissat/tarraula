@@ -42,7 +42,7 @@ export function Cta() {
         <div className="lg:col-span-6">
           <div data-clip className="overflow-hidden" style={{ aspectRatio: photo.ratio }}>
             <div data-parallax className="relative size-full scale-110">
-              <Image src={photo.src} alt="Proyecto Oceana, Costa Real" fill sizes="(min-width:1024px) 50vw, 100vw" className="object-contain" />
+              <Image src={photo.src} alt="Proyecto de diseño de interiores Oceana, Costa Real" fill sizes="(min-width:1024px) 50vw, 100vw" className="object-contain" />
             </div>
           </div>
           <p data-reveal className="mt-4 flex justify-between text-xs uppercase tracking-[0.2em] text-muted">

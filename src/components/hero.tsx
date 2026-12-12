@@ -22,7 +22,7 @@ export function Hero() {
       <div className="absolute inset-0 -z-10 overflow-hidden">
         <Image
           src={img("inicio/Hero.webp")}
-          alt="Interior diseñado por Tarraula"
+          alt="Sala y comedor con diseño de interiores de Tarraula en El Salvador"
           fill
           priority
           sizes="100vw"
@@ -82,10 +82,11 @@ export function Hero() {
       <div data-hero-content className="mx-auto flex w-full max-w-7xl flex-1 flex-col justify-end px-6 pb-8 pt-6 lg:pb-10">
         <p data-hero-eyebrow className="mt-auto flex items-center gap-4 text-[0.7rem] uppercase tracking-[0.3em] text-white/85">
           <span data-hero-line className="h-px w-12 origin-left bg-white/70" />
-          Estudio de interiorismo · El Salvador · Desde 1967
+          Diseño de interiores · El Salvador · Desde 1967
         </p>
 
         <h1 className="mt-4 max-w-4xl font-serif text-[clamp(2.25rem,min(6.2vw,10.5svh),6rem)] leading-[1.02] tracking-tight">
+          <span className="sr-only">Tarraula, diseño de interiores en El Salvador. </span>
           <span data-hero-title className="block">
             Decoramos el espacio en el que quieres
           </span>

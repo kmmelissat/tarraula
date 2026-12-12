@@ -86,7 +86,7 @@ export function Testimonials() {
                   <span data-t-img className="absolute inset-0 block">
                     <Image
                       src={img(it.src)}
-                      alt={`Testimonio ${it.name}`}
+                      alt={`Testimonio de ${it.name}, cliente de Tarraula`}
                       fill
                       sizes="40vw"
                       className={`object-cover transition duration-[900ms] ease-out ${on ? "scale-[1.03]" : "scale-100 saturate-[0.6] brightness-[0.85]"}`}
@@ -124,7 +124,7 @@ export function Testimonials() {
           {items.map((it, i) => (
             <article key={it.name}>
               <Link href={it.href} className={`relative block overflow-hidden bg-surface ${i === 1 ? "mx-auto max-w-xs" : ""}`} style={{ aspectRatio: it.ratio }}>
-                <Image src={img(it.src)} alt={`Testimonio ${it.name}`} fill sizes="100vw" className="object-cover" />
+                <Image src={img(it.src)} alt={`Testimonio de ${it.name}, cliente de Tarraula`} fill sizes="100vw" className="object-cover" />
               </Link>
               <div className="mt-5 border-t border-foreground pt-4">
                 <p className="font-serif text-3xl">{it.name}</p>

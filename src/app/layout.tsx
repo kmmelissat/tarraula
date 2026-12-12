@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Playfair_Display, DM_Sans } from "next/font/google";
 import "./globals.css";
 
@@ -9,15 +9,49 @@ const serif = Playfair_Display({
 });
 const sans = DM_Sans({ variable: "--font-sans-body", subsets: ["latin"] });
 
+const SITE_URL = "https://tarraula.us";
+const TITLE = "Diseño de interiores en El Salvador · Tarraula";
+const DESCRIPTION =
+  "Estudio de diseño de interiores en El Salvador desde 1967. Interiorismo y decoración de casas y negocios, con proyectos llave en mano y asesoramiento personalizado.";
+
 export const metadata: Metadata = {
-  title: "Tarraula · Estudio de interiorismo en El Salvador",
-  description:
-    "Más de 50 años transformando casas y negocios en El Salvador y España. Del primer boceto a la llave en mano.",
+  metadataBase: new URL(SITE_URL),
+  title: { default: TITLE, template: "%s · Tarraula" },
+  description: DESCRIPTION,
+  applicationName: "Tarraula",
+  keywords: [
+    "diseño de interiores El Salvador",
+    "interiorismo El Salvador",
+    "decoración de interiores San Salvador",
+    "diseñador de interiores El Salvador",
+    "estudio de interiorismo",
+    "proyectos llave en mano",
+    "remodelación de casas",
+    "diseño de interiores comercial",
+    "Tarraula",
+  ],
+  category: "design",
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    siteName: "Tarraula",
+    locale: "es_SV",
+    url: "/",
+    title: TITLE,
+    description: DESCRIPTION,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESCRIPTION,
+  },
 };
+
+export const viewport: Viewport = { themeColor: "#2d292a" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="es" className={`${serif.variable} ${sans.variable} antialiased`}>
+    <html lang="es-SV" className={`${serif.variable} ${sans.variable} antialiased`}>
       <body>{children}</body>
     </html>
   );

@@ -105,12 +105,12 @@ export function History() {
         <div className="flex flex-col gap-4 lg:flex-row">
           <div data-h-photo className="relative overflow-hidden bg-neutral-700 lg:basis-0" style={{ flexGrow: 900 / 1309, aspectRatio: 900 / 1309 }}>
             <div data-h-img className="absolute inset-0">
-              <Image src={img("inicio/abuelo-y-papa.webp")} alt="Equipo Tarraula" fill sizes="(min-width:1024px) 30vw, 100vw" className="object-cover" />
+              <Image src={img("inicio/abuelo-y-papa.webp")} alt="Fundadores de Tarraula, estudio familiar de diseño de interiores en El Salvador" fill sizes="(min-width:1024px) 30vw, 100vw" className="object-cover" />
             </div>
           </div>
           <div data-h-photo className="relative overflow-hidden bg-neutral-700 lg:basis-0" style={{ flexGrow: 1920 / 1280, aspectRatio: 1920 / 1280 }}>
             <div data-h-img className="absolute inset-0">
-              <Image src={img("proyectos/2.webp")} alt="Proyecto de interiorismo diseñado por Tarraula" fill sizes="(min-width:1024px) 60vw, 100vw" className="object-cover" />
+              <Image src={img("proyectos/2.webp")} alt="Proyecto de diseño de interiores realizado por Tarraula" fill sizes="(min-width:1024px) 60vw, 100vw" className="object-cover" />
             </div>
           </div>
         </div>
